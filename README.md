@@ -1,0 +1,46 @@
+# Maniac Audiobooks
+
+Free audiobooks of 11 classics on power, war, politics and philosophy. A natural-sounding British voice reads them.
+
+**Click a title to download it.** Each file is one `.m4b` audiobook with chapters and title, so it opens straight into an audiobook player.
+
+| Book | Author | Translated by | Length | Size |
+|---|---|---|---|---|
+| The Prince *(coming soon)* | Niccolò Machiavelli | W. K. Marriott | — | — |
+| The Art of War *(coming soon)* | Sun Tzu | Lionel Giles | — | — |
+| Lives of the Noble Grecians and Romans *(coming soon)* | Plutarch | John Dryden, revised by Arthur Hugh Clough | — | — |
+| Meditations *(coming soon)* | Marcus Aurelius | Meric Casaubon | — | — |
+| The Republic *(coming soon)* | Plato | Benjamin Jowett | — | — |
+| The Histories, Volume 1 (Books I–IV) *(coming soon)* | Herodotus | G. C. Macaulay | — | — |
+| The Histories, Volume 2 (Books V–IX) *(coming soon)* | Herodotus | G. C. Macaulay | — | — |
+| History of the Peloponnesian War *(coming soon)* | Thucydides | Richard Crawley | — | — |
+| The Iliad *(coming soon)* | Homer | Andrew Lang, Walter Leaf and Ernest Myers | — | — |
+| [The Art of Worldly Wisdom](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Art-of-Worldly-Wisdom.m4b) | Baltasar Gracián | Joseph Jacobs | 3 h 53 min | 58 MB |
+| The Histories, Volume 1 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
+| The Histories, Volume 2 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
+| Cyropaedia: The Education of Cyrus *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
+
+1 of 13 files are ready (4 hours so far). The rest are still being recorded and will show up here as they finish.
+
+## Notes on the editions
+
+- **The Art of War:** With Giles' introduction; his bracketed commentary is left out.
+- **Lives of the Noble Grecians and Romans:** The longest book here.
+- **The Republic:** Includes Jowett's introduction and analysis.
+- **The Iliad:** Prose translation.
+- **The Art of Worldly Wisdom:** Read from a scan of the 1904 edition, so a few words may be misread.
+
+## How to listen
+
+- **iPhone / iPad:** tap a title, then open the downloaded file in **Books** or **BookPlayer**.
+- **Mac:** double-click the file to open it in **Books**, or use **VLC**.
+- **Android:** open it in **Smart AudioBook Player**, **Voice** or **VLC**.
+- **Windows / Linux:** **VLC** or **foobar2000** play it with its chapters.
+
+## About the recordings
+
+An AI voice reads every book: *George*, a British male voice from the open-source [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) speech model, running offline on a Mac.
+The text was cleaned before reading, so the narrator skips tables of contents, indexes, footnotes and editors' notes.
+AI narration can occasionally stress or pronounce a word oddly, especially Greek and Latin names.
+
+The original texts and these translations are in the public domain.
