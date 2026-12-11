@@ -15,20 +15,21 @@ Free audiobooks of 11 classics on power, war, politics and philosophy. A natural
 | The Histories, Volume 2 (Books V–IX) *(coming soon)* | Herodotus | G. C. Macaulay | — | — |
 | History of the Peloponnesian War *(coming soon)* | Thucydides | Richard Crawley | — | — |
 | The Iliad *(coming soon)* | Homer | Andrew Lang, Walter Leaf and Ernest Myers | — | — |
-| [The Art of Worldly Wisdom](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Art-of-Worldly-Wisdom.m4b) | Baltasar Gracián | Joseph Jacobs | 3 h 53 min | 58 MB |
+| The Art of Worldly Wisdom *(coming soon)* | Baltasar Gracián | Joseph Jacobs | — | — |
 | The Histories, Volume 1 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | The Histories, Volume 2 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | Cyropaedia: The Education of Cyrus *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
 
-1 of 13 files are ready (4 hours so far). The rest are still being recorded and will show up here as they finish.
+0 of 13 files are ready (0 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
-- **The Art of War:** With Giles' introduction; his bracketed commentary is left out.
+- **The Art of War:** Sun Tzu's thirteen chapters. Giles' long scholarly introduction and his commentary are left out.
 - **Lives of the Noble Grecians and Romans:** The longest book here.
-- **The Republic:** Includes Jowett's introduction and analysis.
+- **The Republic:** Plato's ten books. Jowett's 99,000-word introduction and analysis is left out.
 - **The Iliad:** Prose translation.
 - **The Art of Worldly Wisdom:** Read from a scan of the 1904 edition, so a few words may be misread.
+- **The Histories, Volume 2:** The translator's appendices (tables and lists) are left out.
 
 ## How to listen
 
