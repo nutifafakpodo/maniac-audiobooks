@@ -14,13 +14,13 @@ Free audiobooks of 11 classics on power, war, politics and philosophy. A natural
 | The Histories, Volume 1 (Books I–IV) *(coming soon)* | Herodotus | G. C. Macaulay | — | — |
 | [The Histories, Volume 2 (Books V–IX)](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Herodotus-Histories-Vol2.m4b) | Herodotus | G. C. Macaulay | 13 h 33 min | 203 MB |
 | History of the Peloponnesian War *(coming soon)* | Thucydides | Richard Crawley | — | — |
-| The Iliad *(coming soon)* | Homer | Andrew Lang, Walter Leaf and Ernest Myers | — | — |
+| [The Iliad](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Iliad.m4b) | Homer | Andrew Lang, Walter Leaf and Ernest Myers | 15 h 38 min | 234 MB |
 | [The Art of Worldly Wisdom](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Art-of-Worldly-Wisdom.m4b) | Baltasar Gracián | Joseph Jacobs | 3 h 52 min | 58 MB |
 | The Histories, Volume 1 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | The Histories, Volume 2 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | [Cyropaedia: The Education of Cyrus](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Cyropaedia.m4b) | Xenophon | H. G. Dakyns | 10 h 17 min | 154 MB |
 
-5 of 13 files are ready (34 hours so far). The rest are still being recorded and will show up here as they finish.
+6 of 13 files are ready (49 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
