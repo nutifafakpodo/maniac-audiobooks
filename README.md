@@ -6,7 +6,7 @@ Free audiobooks of 11 classics on power, war, politics and philosophy. A natural
 
 | Book | Author | Translated by | Length | Size |
 |---|---|---|---|---|
-| The Prince *(coming soon)* | Niccolò Machiavelli | W. K. Marriott | — | — |
+| [The Prince](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Prince.m4b) | Niccolò Machiavelli | W. K. Marriott | 4 h 55 min | 74 MB |
 | [The Art of War](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Art-of-War.m4b) | Sun Tzu | Lionel Giles | 1 h 12 min | 18 MB |
 | Lives of the Noble Grecians and Romans *(coming soon)* | Plutarch | John Dryden, revised by Arthur Hugh Clough | — | — |
 | Meditations *(coming soon)* | Marcus Aurelius | Meric Casaubon | — | — |
@@ -20,7 +20,7 @@ Free audiobooks of 11 classics on power, war, politics and philosophy. A natural
 | The Histories, Volume 2 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | [Cyropaedia: The Education of Cyrus](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Cyropaedia.m4b) | Xenophon | H. G. Dakyns | 10 h 17 min | 154 MB |
 
-3 of 13 files are ready (15 hours so far). The rest are still being recorded and will show up here as they finish.
+4 of 13 files are ready (20 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
