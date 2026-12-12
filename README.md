@@ -10,7 +10,7 @@ Free audiobooks of 11 classics on power, war, politics and philosophy. A natural
 | [The Art of War](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Art-of-War.m4b) | Sun Tzu | Lionel Giles | 1 h 12 min | 18 MB |
 | Lives of the Noble Grecians and Romans *(coming soon)* | Plutarch | John Dryden, revised by Arthur Hugh Clough | — | — |
 | [Meditations](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Meditations.m4b) | Marcus Aurelius | Meric Casaubon | 7 h 04 min | 106 MB |
-| The Republic *(coming soon)* | Plato | Benjamin Jowett | — | — |
+| [The Republic](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Republic.m4b) | Plato | Benjamin Jowett | 12 h 28 min | 186 MB |
 | [The Histories, Volume 1 (Books I–IV)](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Herodotus-Histories-Vol1.m4b) | Herodotus | G. C. Macaulay | 14 h 28 min | 217 MB |
 | [The Histories, Volume 2 (Books V–IX)](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Herodotus-Histories-Vol2.m4b) | Herodotus | G. C. Macaulay | 13 h 33 min | 203 MB |
 | [History of the Peloponnesian War](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Thucydides-Peloponnesian-War.m4b) | Thucydides | Richard Crawley | 21 h 34 min | 323 MB |
@@ -20,7 +20,7 @@ Free audiobooks of 11 classics on power, war, politics and philosophy. A natural
 | The Histories, Volume 2 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | [Cyropaedia: The Education of Cyrus](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Cyropaedia.m4b) | Xenophon | H. G. Dakyns | 10 h 17 min | 154 MB |
 
-9 of 13 files are ready (93 hours so far). The rest are still being recorded and will show up here as they finish.
+10 of 13 files are ready (105 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
