@@ -28,7 +28,7 @@ What this does (see POLICY.md):
   * Drops Chinnock's glosses inside Arrian's text: twelve "(i.e. ...)" explanations
     (Coele-Syria, the angled wings, countermarching, twenty-three miles, a mile and a quarter,
     thigh, the west, Africa, Cadiz, the Mediterranean, Carthage, the Sea of Azov), "(or
-    Danube)", the dates "(B.C. 335)", "(B.C. 334.)" and "(18 April to 18 May, 326 B.C.)", and
+    Danube)", "(Epirus)", "(viz. at the river Tanais)", the dates "(B.C. 335)", "(B.C. 334.)" and "(18 April to 18 May, 326 B.C.)", and
     the English renderings of Greek and Latin terms "Equites (Knights)", "Epigoni
     (successors)", "Soter (the preserver)", "Prodromi (runners forward)". Words Chinnock
     supplies to complete Arrian's sense ("crossed (the Hellespont)", "who (went) with
@@ -90,6 +90,8 @@ GLOSSES = [
     (r" \(i\.e\. Carthage\)", 1),
     (r" \(i\.e\. the Sea of Azov\)", 1),
     (r" \(or Danube\)", 1),
+    (r" \(Epirus\)", 1),                       # "king of the mainland (Epirus) around Ambracia"
+    (r" \(namely, at the river Tanais\)", 1),  # "(viz. at ...)", after generic() has run
     (r" \(B\.C\. 335\)", 1),
     (r"\(B\.C\. 334\.\) ", 1),
     (r" \(18 April to 18 May, 326 B\.C\.\)", 1),
@@ -355,3 +357,6 @@ def fix(book):
         return toc[frag]
     book._edit_toc(fn)
     assert done == set(toc), set(toc) - done
+
+    # A voice reads "II." as "I I".
+    rep_all(r"King Cotys II\.", "King Cotys the Second", 1)
