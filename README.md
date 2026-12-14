@@ -1,6 +1,6 @@
 # Maniac Audiobooks
 
-Free audiobooks of 63 classics of power, war, politics, philosophy, psychology and literature. A natural-sounding British voice reads them.
+Free audiobooks of 64 classics of power, war, politics, philosophy, psychology and literature. A natural-sounding British voice reads them.
 
 **Click a title to download it.** Each file is one `.m4b` audiobook with chapters and title, so it opens straight into an audiobook player.
 
@@ -20,7 +20,7 @@ Free audiobooks of 63 classics of power, war, politics, philosophy, psychology a
 | [The Histories, Volume 2](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Polybius-Histories-Vol2.m4b) | Polybius | Evelyn S. Shuckburgh | 20 h 20 min | 304 MB |
 | [Cyropaedia: The Education of Cyrus](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Cyropaedia.m4b) | Xenophon | H. G. Dakyns | 10 h 17 min | 154 MB |
 | The Nicomachean Ethics *(coming soon)* | Aristotle | D. P. Chase | — | — |
-| The Enchiridion *(coming soon)* | Epictetus | Thomas Wentworth Higginson | — | — |
+| [The Enchiridion](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Enchiridion.m4b) | Epictetus | Thomas Wentworth Higginson | 1 h 00 min | 15 MB |
 | A Selection from the Discourses of Epictetus, with the Encheiridion *(coming soon)* | Epictetus | George Long | — | — |
 | Discourses on the First Decade of Titus Livius *(coming soon)* | Niccolò Machiavelli | Ninian Hill Thomson | — | — |
 | The Problems of Philosophy *(coming soon)* | Bertrand Russell |  | — | — |
@@ -36,7 +36,7 @@ Free audiobooks of 63 classics of power, war, politics, philosophy, psychology a
 | The Social Contract and Discourses *(coming soon)* | Jean-Jacques Rousseau | G. D. H. Cole | — | — |
 | An Enquiry Concerning Human Understanding *(coming soon)* | David Hume |  | — | — |
 | The Analects of Confucius *(coming soon)* | Confucius | James Legge | — | — |
-| The Tao Teh King, or the Tao and its Characteristics *(coming soon)* | Laozi | James Legge | — | — |
+| [The Tao Teh King, or the Tao and its Characteristics](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Tao-Te-Ching.m4b) | Laozi | James Legge | 1 h 11 min | 17 MB |
 | The Confessions of Saint Augustine *(coming soon)* | Saint Augustine | E. B. Pusey | — | — |
 | Crime and Punishment *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
 | The Brothers Karamazov *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
@@ -74,8 +74,9 @@ Free audiobooks of 63 classics of power, war, politics, philosophy, psychology a
 | Anabasis *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
 | De Bello Gallico and Other Commentaries *(coming soon)* | Julius Caesar | W. A. McDevitte and W. S. Bohn | — | — |
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
+| The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 
-13 of 68 files are ready (228 hours so far). The rest are still being recorded and will show up here as they finish.
+15 of 69 files are ready (230 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
@@ -124,6 +125,7 @@ Free audiobooks of 63 classics of power, war, politics, philosophy, psychology a
 - **Anabasis:** The translator's footnotes, including the list of Persian governors and distances that the manuscripts add at the very end, are left out.
 - **De Bello Gallico and Other Commentaries:** The Everyman bibliography of editions and translations and the index are left out.
 - **The Lives of the Twelve Caesars:** Dr. Thomson's essays on the politics and literature of each reign, about 47,000 words printed after each Life, are left out, along with the footnotes and index.
+- **The Campaigns of Alexander:** Arrian's Preface and seven Books, with Chinnock's short Life of Arrian. His footnotes, glosses and index of names are left out.
 
 ## How to listen
 
