@@ -60,7 +60,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | The Interpretation of Dreams *(coming soon)* | Sigmund Freud | A. A. Brill | — | — |
 | A General Introduction to Psychoanalysis *(coming soon)* | Sigmund Freud | G. Stanley Hall | — | — |
 | Psychopathology of Everyday Life *(coming soon)* | Sigmund Freud | A. A. Brill | — | — |
-| Group Psychology and the Analysis of the Ego *(coming soon)* | Sigmund Freud | James Strachey | — | — |
+| [Group Psychology and the Analysis of the Ego](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Group-Psychology.m4b) | Sigmund Freud | James Strachey | 3 h 01 min | 45 MB |
 | Psychology of the Unconscious *(coming soon)* | C. G. Jung | Beatrice M. Hinkle | — | — |
 | The Crowd: A Study of the Popular Mind *(coming soon)* | Gustave Le Bon |  | — | — |
 | The Varieties of Religious Experience: A Study in Human Nature *(coming soon)* | William James |  | — | — |
@@ -76,7 +76,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 
-17 of 69 files are ready (238 hours so far). The rest are still being recorded and will show up here as they finish.
+18 of 69 files are ready (241 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
