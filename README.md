@@ -1,6 +1,6 @@
 # Maniac Audiobooks
 
-Free audiobooks of 11 classics on power, war, politics and philosophy. A natural-sounding British voice reads them.
+Free audiobooks of 63 classics of power, war, politics, philosophy, psychology and literature. A natural-sounding British voice reads them.
 
 **Click a title to download it.** Each file is one `.m4b` audiobook with chapters and title, so it opens straight into an audiobook player.
 
@@ -19,8 +19,63 @@ Free audiobooks of 11 classics on power, war, politics and philosophy. A natural
 | [The Histories, Volume 1](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Polybius-Histories-Vol1.m4b) | Polybius | Evelyn S. Shuckburgh | 25 h 10 min | 377 MB |
 | [The Histories, Volume 2](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Polybius-Histories-Vol2.m4b) | Polybius | Evelyn S. Shuckburgh | 20 h 20 min | 304 MB |
 | [Cyropaedia: The Education of Cyrus](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Cyropaedia.m4b) | Xenophon | H. G. Dakyns | 10 h 17 min | 154 MB |
+| The Nicomachean Ethics *(coming soon)* | Aristotle | D. P. Chase | — | — |
+| The Enchiridion *(coming soon)* | Epictetus | Thomas Wentworth Higginson | — | — |
+| A Selection from the Discourses of Epictetus, with the Encheiridion *(coming soon)* | Epictetus | George Long | — | — |
+| Discourses on the First Decade of Titus Livius *(coming soon)* | Niccolò Machiavelli | Ninian Hill Thomson | — | — |
+| The Problems of Philosophy *(coming soon)* | Bertrand Russell |  | — | — |
+| Beyond Good and Evil *(coming soon)* | Friedrich Nietzsche | Helen Zimmern | — | — |
+| Thus Spake Zarathustra: A Book for All and None *(coming soon)* | Friedrich Nietzsche | Thomas Common | — | — |
+| The Genealogy of Morals *(coming soon)* | Friedrich Nietzsche | Horace B. Samuel; "Peoples and Countries" translated by J. M. Kennedy | — | — |
+| The Birth of Tragedy *(coming soon)* | Friedrich Nietzsche | William A. Haussmann | — | — |
+| The Antichrist *(coming soon)* | Friedrich Nietzsche | H. L. Mencken | — | — |
+| The Joyful Wisdom *(coming soon)* | Friedrich Nietzsche | Thomas Common, Paul V. Cohn and Maude D. Petre | — | — |
+| The Critique of Pure Reason *(coming soon)* | Immanuel Kant | J. M. D. Meiklejohn | — | — |
+| On Liberty *(coming soon)* | John Stuart Mill |  | — | — |
+| Leviathan *(coming soon)* | Thomas Hobbes |  | — | — |
+| The Social Contract and Discourses *(coming soon)* | Jean-Jacques Rousseau | G. D. H. Cole | — | — |
+| An Enquiry Concerning Human Understanding *(coming soon)* | David Hume |  | — | — |
+| The Analects of Confucius *(coming soon)* | Confucius | James Legge | — | — |
+| The Tao Teh King, or the Tao and its Characteristics *(coming soon)* | Laozi | James Legge | — | — |
+| The Confessions of Saint Augustine *(coming soon)* | Saint Augustine | E. B. Pusey | — | — |
+| Crime and Punishment *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| The Brothers Karamazov *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| Notes from the Underground *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| The Idiot *(coming soon)* | Fyodor Dostoevsky | Eva Martin | — | — |
+| The Possessed (Demons) *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| The Gambler *(coming soon)* | Fyodor Dostoevsky | C. J. Hogarth | — | — |
+| White Nights and Other Stories *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| The House of the Dead *(coming soon)* | Fyodor Dostoevsky | Uncredited (Everyman's Library 1911 text, generally attributed to H. Sutherland Edwards) | — | — |
+| The Dream of a Ridiculous Man *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| Human, All Too Human, Volume 1 *(coming soon)* | Friedrich Nietzsche | Helen Zimmern | — | — |
+| Human, All Too Human, Volume 2 *(coming soon)* | Friedrich Nietzsche | Paul V. Cohn | — | — |
+| The Dawn of Day *(coming soon)* | Friedrich Nietzsche | J. M. Kennedy | — | — |
+| Ecce Homo *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici (poems by Paul V. Cohn, Herman Scheffauer and Francis Bickley) | — | — |
+| The Twilight of the Idols and The Antichrist *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
+| The Will to Power, Volume 1 *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
+| The Will to Power, Volume 2 *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
+| The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
+| The Principles of Psychology, Volume 1 *(coming soon)* | William James |  | — | — |
+| The Principles of Psychology, Volume 2 *(coming soon)* | William James |  | — | — |
+| The Interpretation of Dreams *(coming soon)* | Sigmund Freud | A. A. Brill | — | — |
+| A General Introduction to Psychoanalysis *(coming soon)* | Sigmund Freud | G. Stanley Hall | — | — |
+| Psychopathology of Everyday Life *(coming soon)* | Sigmund Freud | A. A. Brill | — | — |
+| Group Psychology and the Analysis of the Ego *(coming soon)* | Sigmund Freud | James Strachey | — | — |
+| Psychology of the Unconscious *(coming soon)* | C. G. Jung | Beatrice M. Hinkle | — | — |
+| The Crowd: A Study of the Popular Mind *(coming soon)* | Gustave Le Bon |  | — | — |
+| The Varieties of Religious Experience: A Study in Human Nature *(coming soon)* | William James |  | — | — |
+| Talks to Teachers on Psychology; and to Students on Some of Life's Ideals *(coming soon)* | William James |  | — | — |
+| The Expression of the Emotions in Man and Animals *(coming soon)* | Charles Darwin |  | — | — |
+| Human Nature and Conduct *(coming soon)* | John Dewey |  | — | — |
+| The Anatomy of Melancholy *(coming soon)* | Robert Burton |  | — | — |
+| Psychology 2e *(coming soon)* | Rose M. Spielman, William J. Jenkins, Marilyn D. Lovett et al. (OpenStax) |  | — | — |
+| Cognitive Psychology *(coming soon)* | Mehgan Andrade and Neil Walker (College of the Canyons) |  | — | — |
+| On War *(coming soon)* | Carl von Clausewitz | J. J. Graham | — | — |
+| Anabasis *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
+| De Bello Gallico and Other Commentaries *(coming soon)* | Julius Caesar | W. A. McDevitte and W. S. Bohn | — | — |
+| The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 
-All 13 files are ready: 228 hours of listening.
+13 of 68 files are ready (228 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
@@ -30,6 +85,45 @@ All 13 files are ready: 228 hours of listening.
 - **The Iliad:** Prose translation.
 - **The Art of Worldly Wisdom:** Read from a scan of the 1904 edition, so a few words may be misread.
 - **The Histories, Volume 2:** The translator's appendices (tables and lists) are left out.
+- **The Nicomachean Ethics:** The translator's 230 endnotes and the Everyman list of Aristotle's works, editions and translations are left out.
+- **The Enchiridion:** The 1955 edition's bibliography, footnotes and publisher's catalogue are left out.
+- **A Selection from the Discourses of Epictetus, with the Encheiridion:** This is George Long's selection of the Discourses with the complete Encheiridion; Long's brief notes in Greek and the scholarly references in his biographical note are left out.
+- **Thus Spake Zarathustra: A Book for All and None:** Anthony M. Ludovici's 16,000-word appendix of notes and commentary on the book is left out; Elisabeth Förster-Nietzsche's introduction is kept.
+- **The Genealogy of Morals:** The translator's eleven short footnotes, mostly the German words behind his translation, are left out.
+- **The Birth of Tragedy:** The translators' footnotes are left out, including their English versions of the German verse Nietzsche quotes, and so is Haussmann's closing Translator's Note.
+- **The Antichrist:** Mencken's 30 footnotes (short glosses and Bible verse references) are left out.
+- **Leviathan:** Hobbes's margin notes and his table of the sciences in Chapter IX are left out.
+- **The Social Contract and Discourses:** G. D. H. Cole's reading list and bibliography are left out; his introduction and all of Rousseau's own notes are kept.
+- **An Enquiry Concerning Human Understanding:** The editor's index and paragraph numbers are left out, as are Hume's short citation footnotes and one untranslated Latin quotation from Cicero; his explanatory footnotes are read after the paragraphs they belong to.
+- **Crime and Punishment:** Constance Garnett's three short footnotes are left out.
+- **The Brothers Karamazov:** Constance Garnett's nine short translator's footnotes are left out.
+- **The Idiot:** The translator's six short bracketed explanations of Russian words and places are left out.
+- **The Gambler:** The Project Gutenberg title page, contents and licence, and the translator's four short footnotes, are left out.
+- **The House of the Dead:** The edition's list of earlier English translations and the translator's footnotes and bracketed glosses are left out.
+- **The Dream of a Ridiculous Man:** This recording is The Dream of a Ridiculous Man only; the other seven stories in the Gutenberg Short Stories volume it comes from are left out.
+- **Human, All Too Human, Volume 1:** J. M. Kennedy's twenty short footnotes are left out, and a page of his introduction that was missing from the Gutenberg text has been restored from the printed edition.
+- **Ecce Homo:** The translator's footnotes and the printed musical score of Nietzsche's "Hymn to Life" at the end of the volume are left out.
+- **The Twilight of the Idols and The Antichrist:** The translator's footnotes, the Gutenberg title page, imprint, contents list and licence are left out.
+- **The Will to Power, Volume 1:** The title page, the table of contents, the page numbers and the translator's footnotes are left out.
+- **The Will to Power, Volume 2:** The title page, the table of contents, the page numbers and the translator's footnotes are left out.
+- **The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms:** The translator's footnotes and his page references are left out; Nietzsche's own three footnotes are read after the paragraphs they belong to.
+- **The Principles of Psychology, Volume 1:** The title page, table of contents, index, figure legends, numerical tables and James's source references and reading lists are left out.
+- **The Principles of Psychology, Volume 2:** The title page, table of contents, index, figure legends and James's source references and reading lists are left out.
+- **The Interpretation of Dreams:** Freud's and Brill's footnotes, the bibliography ("Literary Index"), the index and the three diagrams of the mind's apparatus in Chapter VII are left out.
+- **A General Introduction to Psychoanalysis:** The translator's footnotes (mostly glosses of German word-play and references) and the index are left out.
+- **Psychopathology of Everyday Life:** The index, page references and bibliographic footnotes are left out, but Freud's own explanatory footnotes are read after the paragraphs they belong to.
+- **Group Psychology and the Analysis of the Ego:** The translator's short note, the index and the footnotes that are only references or translator's glosses are left out; Freud's own explanatory footnotes are read after the paragraphs they belong to.
+- **Psychology of the Unconscious:** Jung's 856 endnotes (about 41,000 words, mostly references and source quotations), the contents with chapter synopses, the index and the picture captions are left out, and the Greek quotations are read in English translation.
+- **The Varieties of Religious Experience: A Study in Human Nature:** William James's 363 footnotes (mostly source references) and the index are left out.
+- **Talks to Teachers on Psychology; and to Students on Some of Life's Ideals:** The table of contents, with its short summary of each talk, and James's footnotes that only cite sources are left out.
+- **The Expression of the Emotions in Man and Animals:** Darwin's footnotes (about 9,900 words, mostly references), the lists of contents and illustrations, and his short note on how the photographic plates were made are left out.
+- **The Anatomy of Melancholy:** Left out: Burton's footnotes, his margin notes and his three outline Synopses of the Partitions, the Latin dedication and title pages, the publisher's list of editions, and the index.
+- **Psychology 2e:** The textbook's figures, tables, web-link boxes, learning objectives, glossaries, multiple-choice review questions, reference list and in-text citations are left out, as is most of OpenStax's publisher preface. Not public domain: Psychology 2e by Rose M. Spielman, William J. Jenkins, Marilyn D. Lovett et al., OpenStax, Rice University (https://openstax.org/details/books/psychology-2e), licensed under CC BY-NC-SA 4.0; access for free at openstax.org. This audio adaptation is also CC BY-NC-SA 4.0: free to share, not for sale.
+- **Cognitive Psychology:** Figure captions, tables, glossaries, learning objectives, study and self-check questions, links to videos and websites, and the closing list of source web addresses are left out. Not public domain: Cognitive Psychology by Mehgan Andrade and Neil Walker, College of the Canyons, licensed under CC BY 4.0.
+- **On War:** The footnotes are left out, mostly 1909 comments by the editor F. N. Maude and the translator's glosses, but Clausewitz's own three notes are read in place.
+- **Anabasis:** The translator's footnotes, including the list of Persian governors and distances that the manuscripts add at the very end, are left out.
+- **De Bello Gallico and Other Commentaries:** The Everyman bibliography of editions and translations and the index are left out.
+- **The Lives of the Twelve Caesars:** Dr. Thomson's essays on the politics and literature of each reign, about 47,000 words printed after each Life, are left out, along with the footnotes and index.
 
 ## How to listen
 
@@ -44,4 +138,4 @@ An AI voice reads every book: *George*, a British male voice from the open-sourc
 The text was cleaned before reading, so the narrator skips tables of contents, indexes, footnotes and editors' notes.
 AI narration can occasionally stress or pronounce a word oddly, especially Greek and Latin names.
 
-The original texts and these translations are in the public domain.
+Except where a note above says otherwise, the original texts and these translations are in the public domain.
