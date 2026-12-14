@@ -54,7 +54,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | The Twilight of the Idols and The Antichrist *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
 | The Will to Power, Volume 1 *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
 | The Will to Power, Volume 2 *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
-| The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
+| [The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Case-of-Wagner.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 3 h 06 min | 46 MB |
 | The Principles of Psychology, Volume 1 *(coming soon)* | William James |  | — | — |
 | The Principles of Psychology, Volume 2 *(coming soon)* | William James |  | — | — |
 | The Interpretation of Dreams *(coming soon)* | Sigmund Freud | A. A. Brill | — | — |
@@ -76,7 +76,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 
-18 of 69 files are ready (241 hours so far). The rest are still being recorded and will show up here as they finish.
+19 of 69 files are ready (244 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
