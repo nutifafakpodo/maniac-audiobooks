@@ -35,7 +35,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | Leviathan *(coming soon)* | Thomas Hobbes |  | — | — |
 | The Social Contract and Discourses *(coming soon)* | Jean-Jacques Rousseau | G. D. H. Cole | — | — |
 | An Enquiry Concerning Human Understanding *(coming soon)* | David Hume |  | — | — |
-| The Analects of Confucius *(coming soon)* | Confucius | James Legge | — | — |
+| [The Analects of Confucius](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Analects.m4b) | Confucius | James Legge | 3 h 14 min | 48 MB |
 | [The Tao Teh King, or the Tao and its Characteristics](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Tao-Te-Ching.m4b) | Laozi | James Legge | 1 h 11 min | 17 MB |
 | The Confessions of Saint Augustine *(coming soon)* | Saint Augustine | E. B. Pusey | — | — |
 | Crime and Punishment *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
@@ -76,7 +76,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 
-15 of 69 files are ready (230 hours so far). The rest are still being recorded and will show up here as they finish.
+16 of 69 files are ready (233 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
