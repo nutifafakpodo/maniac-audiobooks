@@ -23,7 +23,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | [The Enchiridion](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Enchiridion.m4b) | Epictetus | Thomas Wentworth Higginson | 1 h 00 min | 15 MB |
 | A Selection from the Discourses of Epictetus, with the Encheiridion *(coming soon)* | Epictetus | George Long | — | — |
 | Discourses on the First Decade of Titus Livius *(coming soon)* | Niccolò Machiavelli | Ninian Hill Thomson | — | — |
-| The Problems of Philosophy *(coming soon)* | Bertrand Russell |  | — | — |
+| [The Problems of Philosophy](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Problems-of-Philosophy.m4b) | Bertrand Russell |  | 4 h 32 min | 68 MB |
 | Beyond Good and Evil *(coming soon)* | Friedrich Nietzsche | Helen Zimmern | — | — |
 | Thus Spake Zarathustra: A Book for All and None *(coming soon)* | Friedrich Nietzsche | Thomas Common | — | — |
 | The Genealogy of Morals *(coming soon)* | Friedrich Nietzsche | Horace B. Samuel; "Peoples and Countries" translated by J. M. Kennedy | — | — |
@@ -76,7 +76,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 
-16 of 69 files are ready (233 hours so far). The rest are still being recorded and will show up here as they finish.
+17 of 69 files are ready (238 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
