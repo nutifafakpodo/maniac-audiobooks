@@ -62,7 +62,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | Psychopathology of Everyday Life *(coming soon)* | Sigmund Freud | A. A. Brill | — | — |
 | [Group Psychology and the Analysis of the Ego](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Group-Psychology.m4b) | Sigmund Freud | James Strachey | 3 h 01 min | 45 MB |
 | Psychology of the Unconscious *(coming soon)* | C. G. Jung | Beatrice M. Hinkle | — | — |
-| The Crowd: A Study of the Popular Mind *(coming soon)* | Gustave Le Bon |  | — | — |
+| [The Crowd: A Study of the Popular Mind](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Crowd.m4b) | Gustave Le Bon |  | 6 h 15 min | 94 MB |
 | The Varieties of Religious Experience: A Study in Human Nature *(coming soon)* | William James |  | — | — |
 | Talks to Teachers on Psychology; and to Students on Some of Life's Ideals *(coming soon)* | William James |  | — | — |
 | The Expression of the Emotions in Man and Animals *(coming soon)* | Charles Darwin |  | — | — |
@@ -76,7 +76,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 
-19 of 69 files are ready (244 hours so far). The rest are still being recorded and will show up here as they finish.
+20 of 69 files are ready (250 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
