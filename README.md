@@ -75,11 +75,11 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | De Bello Gallico and Other Commentaries *(coming soon)* | Julius Caesar | W. A. McDevitte and W. S. Bohn | — | — |
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
-| The Book of Enoch *(coming soon)* | Anonymous | R. H. Charles | — | — |
+| [The Book of Enoch](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Book-of-Enoch.m4b) | Anonymous | R. H. Charles | 4 h 39 min | 69 MB |
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-8 of 72 files are ready (30 hours so far). The rest are still being recorded and will show up here as they finish.
+9 of 72 files are ready (34 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
