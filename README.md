@@ -49,7 +49,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | [The Dream of a Ridiculous Man](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Dream-of-a-Ridiculous-Man.m4b) | Fyodor Dostoevsky | Constance Garnett | 50 min | 13 MB |
 | [Human, All Too Human, Volume 1](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Human-All-Too-Human-Vol1.m4b) | Friedrich Nietzsche | Helen Zimmern | 10 h 46 min | 161 MB |
 | Human, All Too Human, Volume 2 *(coming soon)* | Friedrich Nietzsche | Paul V. Cohn | — | — |
-| The Dawn of Day *(coming soon)* | Friedrich Nietzsche | J. M. Kennedy | — | — |
+| [The Dawn of Day](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Dawn-of-Day.m4b) | Friedrich Nietzsche | J. M. Kennedy | 10 h 38 min | 159 MB |
 | Ecce Homo *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici (poems by Paul V. Cohn, Herman Scheffauer and Francis Bickley) | — | — |
 | [The Twilight of the Idols and The Antichrist](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Twilight-of-the-Idols.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 7 h 54 min | 118 MB |
 | [The Will to Power, Volume 1](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Will-to-Power-Vol1.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 10 h 06 min | 151 MB |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-17 of 72 files are ready (96 hours so far). The rest are still being recorded and will show up here as they finish.
+18 of 72 files are ready (106 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
