@@ -52,7 +52,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | The Dawn of Day *(coming soon)* | Friedrich Nietzsche | J. M. Kennedy | — | — |
 | Ecce Homo *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici (poems by Paul V. Cohn, Herman Scheffauer and Francis Bickley) | — | — |
 | [The Twilight of the Idols and The Antichrist](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Twilight-of-the-Idols.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 7 h 54 min | 118 MB |
-| The Will to Power, Volume 1 *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
+| [The Will to Power, Volume 1](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Will-to-Power-Vol1.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 10 h 06 min | 151 MB |
 | The Will to Power, Volume 2 *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
 | [The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Case-of-Wagner.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 3 h 06 min | 46 MB |
 | The Principles of Psychology, Volume 1 *(coming soon)* | William James |  | — | — |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-15 of 72 files are ready (85 hours so far). The rest are still being recorded and will show up here as they finish.
+16 of 72 files are ready (95 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
