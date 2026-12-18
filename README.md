@@ -1,6 +1,6 @@
 # Maniac Audiobooks
 
-Free audiobooks of 65 classics of power, war, politics, philosophy, psychology and literature. A natural-sounding British voice reads them.
+Free audiobooks of 67 classics of power, war, politics, philosophy, psychology and literature. A natural-sounding British voice reads them.
 
 **Click a title to download it.** Each file is one `.m4b` audiobook with chapters and title, so it opens straight into an audiobook player.
 
@@ -76,8 +76,10 @@ Free audiobooks of 65 classics of power, war, politics, philosophy, psychology a
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 | The Book of Enoch *(coming soon)* | Anonymous | R. H. Charles | — | — |
+| Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
+| Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-6 of 70 files are ready (13 hours so far). The rest are still being recorded and will show up here as they finish.
+6 of 72 files are ready (13 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
@@ -128,6 +130,8 @@ Free audiobooks of 65 classics of power, war, politics, philosophy, psychology a
 - **The Lives of the Twelve Caesars:** Dr. Thomson's essays on the politics and literature of each reign, about 47,000 words printed after each Life, are left out, along with the footnotes and index.
 - **The Campaigns of Alexander:** Arrian's Preface and seven Books, with Chinnock's short Life of Arrian. His footnotes, glosses and index of names are left out.
 - **The Book of Enoch:** From the Ethiopic. W. O. E. Oesterley's introduction is kept; Charles's verse numbers, brackets and footnotes are left out.
+- **Relativity: The Special and General Theory:** Formulas are read aloud in words; the five diagrams and the star table are left out.
+- **Ulysses:** Joyce's text as published in 1922. The 18 episodes carry their usual Homeric names, which Joyce did not print.
 
 ## How to listen
 
