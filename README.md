@@ -46,7 +46,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | The Gambler *(coming soon)* | Fyodor Dostoevsky | C. J. Hogarth | — | — |
 | White Nights and Other Stories *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
 | The House of the Dead *(coming soon)* | Fyodor Dostoevsky | Uncredited (Everyman's Library 1911 text, generally attributed to H. Sutherland Edwards) | — | — |
-| The Dream of a Ridiculous Man *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| [The Dream of a Ridiculous Man](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Dream-of-a-Ridiculous-Man.m4b) | Fyodor Dostoevsky | Constance Garnett | 50 min | 13 MB |
 | [Human, All Too Human, Volume 1](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Human-All-Too-Human-Vol1.m4b) | Friedrich Nietzsche | Helen Zimmern | 10 h 46 min | 161 MB |
 | Human, All Too Human, Volume 2 *(coming soon)* | Friedrich Nietzsche | Paul V. Cohn | — | — |
 | The Dawn of Day *(coming soon)* | Friedrich Nietzsche | J. M. Kennedy | — | — |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-16 of 72 files are ready (95 hours so far). The rest are still being recorded and will show up here as they finish.
+17 of 72 files are ready (96 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
