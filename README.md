@@ -40,7 +40,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | The Confessions of Saint Augustine *(coming soon)* | Saint Augustine | E. B. Pusey | — | — |
 | Crime and Punishment *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
 | The Brothers Karamazov *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
-| Notes from the Underground *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
+| [Notes from the Underground](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Notes-from-Underground.m4b) | Fyodor Dostoevsky | Constance Garnett | 4 h 27 min | 67 MB |
 | The Idiot *(coming soon)* | Fyodor Dostoevsky | Eva Martin | — | — |
 | The Possessed (Demons) *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
 | [The Gambler](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Gambler.m4b) | Fyodor Dostoevsky | C. J. Hogarth | 6 h 13 min | 93 MB |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-21 of 72 files are ready (132 hours so far). The rest are still being recorded and will show up here as they finish.
+22 of 72 files are ready (136 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
