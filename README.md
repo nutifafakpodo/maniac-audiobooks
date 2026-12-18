@@ -43,7 +43,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Notes from the Underground *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
 | The Idiot *(coming soon)* | Fyodor Dostoevsky | Eva Martin | — | — |
 | The Possessed (Demons) *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
-| The Gambler *(coming soon)* | Fyodor Dostoevsky | C. J. Hogarth | — | — |
+| [The Gambler](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Gambler.m4b) | Fyodor Dostoevsky | C. J. Hogarth | 6 h 13 min | 93 MB |
 | White Nights and Other Stories *(coming soon)* | Fyodor Dostoevsky | Constance Garnett | — | — |
 | The House of the Dead *(coming soon)* | Fyodor Dostoevsky | Uncredited (Everyman's Library 1911 text, generally attributed to H. Sutherland Edwards) | — | — |
 | [The Dream of a Ridiculous Man](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Dream-of-a-Ridiculous-Man.m4b) | Fyodor Dostoevsky | Constance Garnett | 50 min | 13 MB |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-18 of 72 files are ready (106 hours so far). The rest are still being recorded and will show up here as they finish.
+19 of 72 files are ready (112 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
