@@ -28,7 +28,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Thus Spake Zarathustra: A Book for All and None *(coming soon)* | Friedrich Nietzsche | Thomas Common | — | — |
 | [The Genealogy of Morals](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Genealogy-of-Morals.m4b) | Friedrich Nietzsche | Horace B. Samuel; "Peoples and Countries" translated by J. M. Kennedy | 6 h 11 min | 93 MB |
 | [The Birth of Tragedy](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Birth-of-Tragedy.m4b) | Friedrich Nietzsche | William A. Haussmann | 6 h 05 min | 91 MB |
-| The Antichrist *(coming soon)* | Friedrich Nietzsche | H. L. Mencken | — | — |
+| [The Antichrist](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Antichrist.m4b) | Friedrich Nietzsche | H. L. Mencken | 3 h 44 min | 56 MB |
 | [The Joyful Wisdom](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Joyful-Wisdom.m4b) | Friedrich Nietzsche | Thomas Common, Paul V. Cohn and Maude D. Petre | 9 h 42 min | 145 MB |
 | The Critique of Pure Reason *(coming soon)* | Immanuel Kant | J. M. D. Meiklejohn | — | — |
 | On Liberty *(coming soon)* | John Stuart Mill |  | — | — |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-23 of 72 files are ready (148 hours so far). The rest are still being recorded and will show up here as they finish.
+24 of 72 files are ready (152 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
