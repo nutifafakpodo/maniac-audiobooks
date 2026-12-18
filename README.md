@@ -72,14 +72,14 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | [Cognitive Psychology](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Cognitive-Psychology.m4b) | Mehgan Andrade and Neil Walker (College of the Canyons) |  | 10 h 56 min | 164 MB |
 | On War *(coming soon)* | Carl von Clausewitz | J. J. Graham | — | — |
 | [Anabasis](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Anabasis.m4b) | Xenophon | H. G. Dakyns | 8 h 58 min | 134 MB |
-| De Bello Gallico and Other Commentaries *(coming soon)* | Julius Caesar | W. A. McDevitte and W. S. Bohn | — | — |
+| [De Bello Gallico and Other Commentaries](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Gallic-War.m4b) | Julius Caesar | W. A. McDevitte and W. S. Bohn | 14 h 54 min | 223 MB |
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
 | [The Book of Enoch](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Book-of-Enoch.m4b) | Anonymous | R. H. Charles | 4 h 39 min | 69 MB |
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-24 of 72 files are ready (152 hours so far). The rest are still being recorded and will show up here as they finish.
+25 of 72 files are ready (167 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
