@@ -66,7 +66,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | The Varieties of Religious Experience: A Study in Human Nature *(coming soon)* | William James |  | — | — |
 | [Talks to Teachers on Psychology; and to Students on Some of Life's Ideals](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Talks-to-Teachers.m4b) | William James |  | 6 h 37 min | 99 MB |
 | The Expression of the Emotions in Man and Animals *(coming soon)* | Charles Darwin |  | — | — |
-| Human Nature and Conduct *(coming soon)* | John Dewey |  | — | — |
+| [Human Nature and Conduct](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Human-Nature-and-Conduct.m4b) | John Dewey |  | 9 h 40 min | 145 MB |
 | The Anatomy of Melancholy *(coming soon)* | Robert Burton |  | — | — |
 | Psychology 2e *(coming soon)* | Rose M. Spielman, William J. Jenkins, Marilyn D. Lovett et al. (OpenStax) |  | — | — |
 | [Cognitive Psychology](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Cognitive-Psychology.m4b) | Mehgan Andrade and Neil Walker (College of the Canyons) |  | 10 h 56 min | 164 MB |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-12 of 72 files are ready (55 hours so far). The rest are still being recorded and will show up here as they finish.
+13 of 72 files are ready (65 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
