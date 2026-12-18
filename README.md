@@ -71,7 +71,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Psychology 2e *(coming soon)* | Rose M. Spielman, William J. Jenkins, Marilyn D. Lovett et al. (OpenStax) |  | — | — |
 | [Cognitive Psychology](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Cognitive-Psychology.m4b) | Mehgan Andrade and Neil Walker (College of the Canyons) |  | 10 h 56 min | 164 MB |
 | On War *(coming soon)* | Carl von Clausewitz | J. J. Graham | — | — |
-| Anabasis *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
+| [Anabasis](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Anabasis.m4b) | Xenophon | H. G. Dakyns | 8 h 58 min | 134 MB |
 | De Bello Gallico and Other Commentaries *(coming soon)* | Julius Caesar | W. A. McDevitte and W. S. Bohn | — | — |
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-13 of 72 files are ready (65 hours so far). The rest are still being recorded and will show up here as they finish.
+14 of 72 files are ready (74 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
