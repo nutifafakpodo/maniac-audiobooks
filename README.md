@@ -1,29 +1,29 @@
 # Maniac Audiobooks
 
-Free audiobooks of 64 classics of power, war, politics, philosophy, psychology and literature. A natural-sounding British voice reads them.
+Free audiobooks of 65 classics of power, war, politics, philosophy, psychology and literature. A natural-sounding British voice reads them.
 
 **Click a title to download it.** Each file is one `.m4b` audiobook with chapters and title, so it opens straight into an audiobook player.
 
 | Book | Author | Translated by | Length | Size |
 |---|---|---|---|---|
-| [The Prince](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Prince.m4b) | Niccolò Machiavelli | W. K. Marriott | 4 h 55 min | 74 MB |
+| The Prince *(coming soon)* | Niccolò Machiavelli | W. K. Marriott | — | — |
 | [The Art of War](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Art-of-War.m4b) | Sun Tzu | Lionel Giles | 1 h 12 min | 18 MB |
-| [Lives of the Noble Grecians and Romans](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Plutarch-Lives.m4b) | Plutarch | John Dryden, revised by Arthur Hugh Clough | 77 h 13 min | 1.16 GB |
-| [Meditations](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Meditations.m4b) | Marcus Aurelius | Meric Casaubon | 7 h 04 min | 106 MB |
-| [The Republic](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Republic.m4b) | Plato | Benjamin Jowett | 12 h 28 min | 186 MB |
-| [The Histories, Volume 1 (Books I–IV)](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Herodotus-Histories-Vol1.m4b) | Herodotus | G. C. Macaulay | 14 h 28 min | 217 MB |
-| [The Histories, Volume 2 (Books V–IX)](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Herodotus-Histories-Vol2.m4b) | Herodotus | G. C. Macaulay | 13 h 33 min | 203 MB |
-| [History of the Peloponnesian War](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Thucydides-Peloponnesian-War.m4b) | Thucydides | Richard Crawley | 21 h 34 min | 323 MB |
-| [The Iliad](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Iliad.m4b) | Homer | Andrew Lang, Walter Leaf and Ernest Myers | 15 h 38 min | 234 MB |
-| [The Art of Worldly Wisdom](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Art-of-Worldly-Wisdom.m4b) | Baltasar Gracián | Joseph Jacobs | 3 h 52 min | 58 MB |
-| [The Histories, Volume 1](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Polybius-Histories-Vol1.m4b) | Polybius | Evelyn S. Shuckburgh | 25 h 10 min | 377 MB |
-| [The Histories, Volume 2](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Polybius-Histories-Vol2.m4b) | Polybius | Evelyn S. Shuckburgh | 20 h 20 min | 304 MB |
-| [Cyropaedia: The Education of Cyrus](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Xenophon-Cyropaedia.m4b) | Xenophon | H. G. Dakyns | 10 h 17 min | 154 MB |
+| Lives of the Noble Grecians and Romans *(coming soon)* | Plutarch | John Dryden, revised by Arthur Hugh Clough | — | — |
+| Meditations *(coming soon)* | Marcus Aurelius | Meric Casaubon | — | — |
+| The Republic *(coming soon)* | Plato | Benjamin Jowett | — | — |
+| The Histories, Volume 1 (Books I–IV) *(coming soon)* | Herodotus | G. C. Macaulay | — | — |
+| The Histories, Volume 2 (Books V–IX) *(coming soon)* | Herodotus | G. C. Macaulay | — | — |
+| History of the Peloponnesian War *(coming soon)* | Thucydides | Richard Crawley | — | — |
+| The Iliad *(coming soon)* | Homer | Andrew Lang, Walter Leaf and Ernest Myers | — | — |
+| The Art of Worldly Wisdom *(coming soon)* | Baltasar Gracián | Joseph Jacobs | — | — |
+| The Histories, Volume 1 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
+| The Histories, Volume 2 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
+| Cyropaedia: The Education of Cyrus *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
 | The Nicomachean Ethics *(coming soon)* | Aristotle | D. P. Chase | — | — |
 | [The Enchiridion](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Enchiridion.m4b) | Epictetus | Thomas Wentworth Higginson | 1 h 00 min | 15 MB |
-| [A Selection from the Discourses of Epictetus, with the Encheiridion](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Epictetus-Discourses.m4b) | Epictetus | George Long | 5 h 56 min | 88 MB |
+| A Selection from the Discourses of Epictetus, with the Encheiridion *(coming soon)* | Epictetus | George Long | — | — |
 | Discourses on the First Decade of Titus Livius *(coming soon)* | Niccolò Machiavelli | Ninian Hill Thomson | — | — |
-| [The Problems of Philosophy](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Problems-of-Philosophy.m4b) | Bertrand Russell |  | 4 h 32 min | 68 MB |
+| The Problems of Philosophy *(coming soon)* | Bertrand Russell |  | — | — |
 | Beyond Good and Evil *(coming soon)* | Friedrich Nietzsche | Helen Zimmern | — | — |
 | Thus Spake Zarathustra: A Book for All and None *(coming soon)* | Friedrich Nietzsche | Thomas Common | — | — |
 | The Genealogy of Morals *(coming soon)* | Friedrich Nietzsche | Horace B. Samuel; "Peoples and Countries" translated by J. M. Kennedy | — | — |
@@ -34,7 +34,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | On Liberty *(coming soon)* | John Stuart Mill |  | — | — |
 | Leviathan *(coming soon)* | Thomas Hobbes |  | — | — |
 | The Social Contract and Discourses *(coming soon)* | Jean-Jacques Rousseau | G. D. H. Cole | — | — |
-| [An Enquiry Concerning Human Understanding](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Enquiry-Human-Understanding.m4b) | David Hume |  | 5 h 54 min | 88 MB |
+| An Enquiry Concerning Human Understanding *(coming soon)* | David Hume |  | — | — |
 | [The Analects of Confucius](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Analects.m4b) | Confucius | James Legge | 3 h 14 min | 48 MB |
 | [The Tao Teh King, or the Tao and its Characteristics](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Tao-Te-Ching.m4b) | Laozi | James Legge | 1 h 11 min | 17 MB |
 | The Confessions of Saint Augustine *(coming soon)* | Saint Augustine | E. B. Pusey | — | — |
@@ -62,7 +62,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | Psychopathology of Everyday Life *(coming soon)* | Sigmund Freud | A. A. Brill | — | — |
 | [Group Psychology and the Analysis of the Ego](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Group-Psychology.m4b) | Sigmund Freud | James Strachey | 3 h 01 min | 45 MB |
 | Psychology of the Unconscious *(coming soon)* | C. G. Jung | Beatrice M. Hinkle | — | — |
-| [The Crowd: A Study of the Popular Mind](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/The-Crowd.m4b) | Gustave Le Bon |  | 6 h 15 min | 94 MB |
+| The Crowd: A Study of the Popular Mind *(coming soon)* | Gustave Le Bon |  | — | — |
 | The Varieties of Religious Experience: A Study in Human Nature *(coming soon)* | William James |  | — | — |
 | Talks to Teachers on Psychology; and to Students on Some of Life's Ideals *(coming soon)* | William James |  | — | — |
 | The Expression of the Emotions in Man and Animals *(coming soon)* | Charles Darwin |  | — | — |
@@ -75,8 +75,9 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 | De Bello Gallico and Other Commentaries *(coming soon)* | Julius Caesar | W. A. McDevitte and W. S. Bohn | — | — |
 | The Lives of the Twelve Caesars *(coming soon)* | Suetonius | Alexander Thomson, revised by T. Forester | — | — |
 | The Campaigns of Alexander *(coming soon)* | Arrian | E. J. Chinnock | — | — |
+| The Book of Enoch *(coming soon)* | Anonymous | R. H. Charles | — | — |
 
-22 of 69 files are ready (262 hours so far). The rest are still being recorded and will show up here as they finish.
+6 of 70 files are ready (13 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
@@ -126,6 +127,7 @@ Free audiobooks of 64 classics of power, war, politics, philosophy, psychology a
 - **De Bello Gallico and Other Commentaries:** The Everyman bibliography of editions and translations and the index are left out.
 - **The Lives of the Twelve Caesars:** Dr. Thomson's essays on the politics and literature of each reign, about 47,000 words printed after each Life, are left out, along with the footnotes and index.
 - **The Campaigns of Alexander:** Arrian's Preface and seven Books, with Chinnock's short Life of Arrian. His footnotes, glosses and index of names are left out.
+- **The Book of Enoch:** From the Ethiopic. W. O. E. Oesterley's introduction is kept; Charles's verse numbers, brackets and footnotes are left out.
 
 ## How to listen
 
