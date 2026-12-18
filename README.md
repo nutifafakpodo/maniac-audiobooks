@@ -53,7 +53,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Ecce Homo *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici (poems by Paul V. Cohn, Herman Scheffauer and Francis Bickley) | — | — |
 | [The Twilight of the Idols and The Antichrist](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Twilight-of-the-Idols.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 7 h 54 min | 118 MB |
 | [The Will to Power, Volume 1](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Will-to-Power-Vol1.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 10 h 06 min | 151 MB |
-| The Will to Power, Volume 2 *(coming soon)* | Friedrich Nietzsche | Anthony M. Ludovici | — | — |
+| [The Will to Power, Volume 2](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Will-to-Power-Vol2.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 11 h 41 min | 175 MB |
 | [The Case of Wagner, Nietzsche Contra Wagner, and Selected Aphorisms](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Case-of-Wagner.m4b) | Friedrich Nietzsche | Anthony M. Ludovici | 3 h 06 min | 46 MB |
 | The Principles of Psychology, Volume 1 *(coming soon)* | William James |  | — | — |
 | The Principles of Psychology, Volume 2 *(coming soon)* | William James |  | — | — |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-22 of 72 files are ready (136 hours so far). The rest are still being recorded and will show up here as they finish.
+23 of 72 files are ready (148 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
