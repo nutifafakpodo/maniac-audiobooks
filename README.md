@@ -69,7 +69,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Human Nature and Conduct *(coming soon)* | John Dewey |  | — | — |
 | The Anatomy of Melancholy *(coming soon)* | Robert Burton |  | — | — |
 | Psychology 2e *(coming soon)* | Rose M. Spielman, William J. Jenkins, Marilyn D. Lovett et al. (OpenStax) |  | — | — |
-| Cognitive Psychology *(coming soon)* | Mehgan Andrade and Neil Walker (College of the Canyons) |  | — | — |
+| [Cognitive Psychology](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Cognitive-Psychology.m4b) | Mehgan Andrade and Neil Walker (College of the Canyons) |  | 10 h 56 min | 164 MB |
 | On War *(coming soon)* | Carl von Clausewitz | J. J. Graham | — | — |
 | Anabasis *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
 | De Bello Gallico and Other Commentaries *(coming soon)* | Julius Caesar | W. A. McDevitte and W. S. Bohn | — | — |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-7 of 72 files are ready (19 hours so far). The rest are still being recorded and will show up here as they finish.
+8 of 72 files are ready (30 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
