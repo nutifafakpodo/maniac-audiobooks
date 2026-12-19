@@ -24,7 +24,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | A Selection from the Discourses of Epictetus, with the Encheiridion *(coming soon)* | Epictetus | George Long | — | — |
 | Discourses on the First Decade of Titus Livius *(coming soon)* | Niccolò Machiavelli | Ninian Hill Thomson | — | — |
 | The Problems of Philosophy *(coming soon)* | Bertrand Russell |  | — | — |
-| Beyond Good and Evil *(coming soon)* | Friedrich Nietzsche | Helen Zimmern | — | — |
+| [Beyond Good and Evil](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Beyond-Good-and-Evil.m4b) | Friedrich Nietzsche | Helen Zimmern | 7 h 11 min | 108 MB |
 | Thus Spake Zarathustra: A Book for All and None *(coming soon)* | Friedrich Nietzsche | Thomas Common | — | — |
 | [The Genealogy of Morals](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Genealogy-of-Morals.m4b) | Friedrich Nietzsche | Horace B. Samuel; "Peoples and Countries" translated by J. M. Kennedy | 6 h 11 min | 93 MB |
 | [The Birth of Tragedy](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Birth-of-Tragedy.m4b) | Friedrich Nietzsche | William A. Haussmann | 6 h 05 min | 91 MB |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-28 of 72 files are ready (194 hours so far). The rest are still being recorded and will show up here as they finish.
+29 of 72 files are ready (201 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
