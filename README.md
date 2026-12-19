@@ -19,7 +19,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | The Histories, Volume 1 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | The Histories, Volume 2 *(coming soon)* | Polybius | Evelyn S. Shuckburgh | — | — |
 | Cyropaedia: The Education of Cyrus *(coming soon)* | Xenophon | H. G. Dakyns | — | — |
-| The Nicomachean Ethics *(coming soon)* | Aristotle | D. P. Chase | — | — |
+| [The Nicomachean Ethics](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Nicomachean-Ethics.m4b) | Aristotle | D. P. Chase | 10 h 23 min | 155 MB |
 | [The Enchiridion](https://github.com/nutifafakpodo/maniac-audiobooks/releases/download/v1/Enchiridion.m4b) | Epictetus | Thomas Wentworth Higginson | 1 h 00 min | 15 MB |
 | A Selection from the Discourses of Epictetus, with the Encheiridion *(coming soon)* | Epictetus | George Long | — | — |
 | Discourses on the First Decade of Titus Livius *(coming soon)* | Niccolò Machiavelli | Ninian Hill Thomson | — | — |
@@ -79,7 +79,7 @@ Free audiobooks of 67 classics of power, war, politics, philosophy, psychology a
 | Relativity: The Special and General Theory *(coming soon)* | Albert Einstein | Robert W. Lawson | — | — |
 | Ulysses *(coming soon)* | James Joyce |  | — | — |
 
-27 of 72 files are ready (183 hours so far). The rest are still being recorded and will show up here as they finish.
+28 of 72 files are ready (194 hours so far). The rest are still being recorded and will show up here as they finish.
 
 ## Notes on the editions
 
